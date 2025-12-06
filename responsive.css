@@ -1,0 +1,329 @@
+/* responsive section start */
+@media screen and (max-width: 1080px) {
+    header {
+        padding: 18px 60px;
+    }
+
+    .navbar a {
+        padding: 0.5rem 0.7rem;
+    }
+
+    .container img {
+        right: 100px;
+    }
+    .home_text {
+        padding: 0 100px;
+    }
+
+    .categories_container .box {
+        padding: 20px;
+    }
+
+    .categories_container .box img {
+        width: 80%;
+    }
+
+    .categories_container .box h2 {
+        font-size: 20px;
+    }
+
+    .categories_container .box span {
+        font-size: 14px;
+    }
+
+    .products_container .box img {
+        width: 200px;
+        display: flex;
+        justify-content: center;
+        margin: auto;
+    }
+
+    .footer {
+        max-width: 892px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    header {
+        padding: 18px 4%;
+    }
+
+    section {
+        padding: 50px 4%;
+    }
+
+    .home_text h1 {
+        font-size: 2rem;
+    }
+
+    .swiper-button-next, 
+    .swiper-button-prev {
+        margin: 0;
+    }
+
+    .categories {
+        margin-top: 40px;
+    }
+
+    .products {
+        margin-top: 40px;
+    }
+
+    .about {
+        margin-top: 40px;
+    }
+
+    .footer {
+        margin-top: 40px;
+    }
+}
+
+@media screen and (max-width: 852px) {
+    header {
+        padding: 12px 4%;
+    }
+
+    #menu_icon {
+        display: initial;
+    }
+
+    .navbar {
+        position: absolute;
+        top: -570px;
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        background: var(--bg-color);
+        box-shadow: 4px 4px 0 4px rgb(14 55 54 / 15%);
+        transition: 0.2s all linear;
+        text-align: left;
+    }
+
+    .navbar a {
+        display: block;
+        padding: 1rem;
+        margin: 0.8rem;
+    }
+
+    .navbar a:hover,
+    .navbar .home_active {
+        border-radius: 0.5rem;
+        color: var(--bg-color);
+    }
+
+    .navbar.active {
+        top: 100%;
+    }
+
+    .home_text h1 {
+        font-size: 1.7rem;
+    }
+
+    .container img {
+        width: 390px;
+    }
+
+    .btn {
+        padding: 0.6rem 1.2rem;
+    }
+
+    .products_container {
+        grid-template-columns: repeat(auto-fit, minmax(244px, auto));
+    }
+
+    .footer {
+        border-radius: 0;
+    }
+
+    .categories {
+        margin-top: 40px;
+    }
+
+    .products {
+        margin-top: 40px;
+    }
+
+    .about {
+        margin-top: 40px;
+    }
+
+    .footer {
+        margin-top: 40px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .container img {
+        right: 60px;
+    }
+    
+    .heading h1 {
+        font-size: 1.2rem;
+    }
+
+    .home_text {
+        margin-top: -100px;
+        margin-left: -20px;
+    }
+
+    .home_text h1 {
+        font-size: 25px;
+    }
+
+    .home_text .btn {
+        width: 170px;
+    }
+
+    .about {
+        grid-template-columns: repeat(auto-fit, minmax(20rem, auto));
+    }
+
+    .about img {
+        order: 2;
+    }
+
+    .about_text {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .btn {
+        max-width: 164px;
+    }
+
+    .customers h2 {
+        font-size: 1.2rem;
+    }
+
+    .categories {
+        margin-top: 40px;
+    }
+
+    .products {
+        margin-top: 40px;
+    }
+
+    .about {
+        margin-top: 40px;
+    }
+
+    .footer {
+        margin-top: 40px;
+    }
+}
+
+@media screen and (max-width: 642px) {
+    .container img {
+        width: 350px;
+    }
+
+    .home_text .btn {
+        width: 200px;
+    }
+
+    .categories {
+        margin-top: 40px;
+    }
+
+    .products {
+        margin-top: 40px;
+    }
+
+    .about {
+        margin-top: 40px;
+    }
+
+    .footer {
+        margin-top: 40px;
+    }
+}
+
+@media screen and (max-width: 546px) {
+    .container img {
+        right: 0;
+        width: 400px;
+        height: 820px;
+        object-fit: contain;
+    }
+
+    .categories {
+        margin-top: 40px;
+    }
+
+    .products {
+        margin-top: 40px;
+    }
+
+    .about {
+        margin-top: 40px;
+    }
+
+    .footer {
+        margin-top: 40px;
+    }
+}
+
+@media screen and (max-width: 370px) {
+    .logo {
+        font-size: 1rem;
+    }
+
+    .profile img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .profile span {
+        font-size: 10px;
+    }
+
+    .home_text {
+        padding-bottom: 7rem;
+    }
+
+    .home_text span {
+        font-size: 16px;
+    }
+
+    .home_text h1 {
+        font-size: 23px;
+    }
+
+    .container img {
+        width: 300px;
+        margin-right: 20px;
+    }
+
+    .heading {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .heading .btn {
+        margin-top: 1rem;
+    }
+
+    .categories_container {
+        gap: 1.5rem;
+    }
+
+    .categories {
+        margin-top: 40px;
+    }
+
+    .products {
+        margin-top: 40px;
+    }
+
+    .about {
+        margin-top: 40px;
+    }
+
+    .footer {
+        margin-top: 40px;
+    }
+}
